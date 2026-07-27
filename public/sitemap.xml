@@ -3,5 +3,15 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>http://localhost:1313/</loc>
+    <lastmod>2026-07-25T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/blog/</loc>
+    <lastmod>2026-07-25T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/blog/systems-of-systems/</loc>
+    <lastmod>2026-07-25T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/what-are-systems-of-systems-isnt-it-the-same-as-microsservices/</loc>
+    <lastmod>2026-07-25T00:00:00+00:00</lastmod>
   </url>
 </urlset>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Blog on Joao Victor Faria</title>
+		<link>http://localhost:1313/blog/</link>
+		<description>Recent content in Blog on Joao Victor Faria</description>
+		<generator>Hugo</generator>
+		<language>en-US</language>
+		
+		
+		
+			<copyright>Copyright © 2026, João Victor Lemes Faria.</copyright>
+		
+		
+			<lastBuildDate>Sat, 25 Jul 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/blog/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>What are Systems of Systems - Isn&#39;t it the same as microsservices?</title>
+				<link>http://localhost:1313/what-are-systems-of-systems-isnt-it-the-same-as-microsservices/</link>
+				<pubDate>Sat, 25 Jul 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/what-are-systems-of-systems-isnt-it-the-same-as-microsservices/</guid>
+				<description>&lt;p&gt;In the past few weeks i started learning about Systems of Systems for a research project at my university and the first thing that got to my mind was, &amp;ldquo;isn&amp;rsquo;t this just a fancy academic word for &amp;lsquo;microsservices&amp;rsquo;?&amp;rdquo; from this question i dig deep into discovering what really are Systems of Systems, found some really cool examples and discovered that is not really just microsservices.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

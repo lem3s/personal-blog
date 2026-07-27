@@ -8,7 +8,7 @@ theme = 'hugo-bearblog'
 # Basic metadata configuration for your blog.
 title = "Joao Victor Faria"
 author = "João Victor Lemes Faria"
-copyright = "Copyright © 2025, João Victor Lemes Faria."
+copyright = "Copyright © 2026, João Victor Lemes Faria."
 languageCode = "en-US"
 
 # Generate a nice robots.txt for SEO
